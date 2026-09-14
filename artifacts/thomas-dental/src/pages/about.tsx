@@ -22,7 +22,7 @@ export default function AboutPage() {
     <div className="bg-cream">
       <PageHero
         eyebrow={practiceInfo.specialty}
-        title="A calmer kind of dental care"
+        title="Dentistry that feels like home"
         subtitle="Thomas Dental was created for patients who want exceptional dentistry without the rushed, one-size-fits-all experience."
       />
 
