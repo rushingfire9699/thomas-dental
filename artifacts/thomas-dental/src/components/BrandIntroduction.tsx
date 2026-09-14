@@ -12,7 +12,7 @@ export default function BrandIntroduction() {
           
           <div className="fade-in-up">
             <SectionHeader
-              title="Good dentistry starts with trust."
+              title="A Dental Office That Feels Like Yours"
               alignment="left"
             />
             <div className="space-y-6 text-navy-700 font-sans font-light leading-relaxed text-lg">
