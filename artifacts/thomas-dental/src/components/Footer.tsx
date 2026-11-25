@@ -1,4 +1,5 @@
 import { Link } from 'wouter';
+import SocialLinks from './SocialLinks';
 import { practiceInfo } from '@/lib/practice-info';
 
 export default function Footer() {
@@ -24,8 +25,12 @@ export default function Footer() {
             <p className="text-navy-300 text-xs uppercase tracking-[0.2em]">
               Thoughtful, Modern Dental Care
             </p>
-            <div className="flex gap-4">
-               {/* Minimal social icons could go here */}
+            <div className="mt-8">
+              <h4 className="mb-4 flex items-center gap-4 text-sm font-display font-bold uppercase tracking-[0.2em] text-aqua-400">
+                <span className="block h-px w-8 bg-aqua-400" aria-hidden="true" />
+                Connect with us
+              </h4>
+              <SocialLinks variant="compact" />
             </div>
           </div>
 

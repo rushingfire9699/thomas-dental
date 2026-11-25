@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import ContactForm from "@/components/ContactForm";
 import PracticeMap from "@/components/PracticeMap";
+import SocialLinks from "@/components/SocialLinks";
 import { practiceInfo } from "@/lib/practice-info";
 
 export default function ContactPage() {
@@ -47,6 +48,10 @@ export default function ContactPage() {
                   </div>
                 ))}
               </dl>
+            </div>
+            <div>
+              <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-aqua-400">Connect with us</p>
+              <SocialLinks variant="compact" />
             </div>
             <Link href="/" className="inline-flex border-b border-aqua-400 pb-1 text-xs font-bold uppercase tracking-[0.2em] text-aqua-400 hover:text-white">
               Back to Home

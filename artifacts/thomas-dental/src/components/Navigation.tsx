@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'wouter';
 import Button from './Button';
+import SocialLinks from './SocialLinks';
 import { practiceInfo } from '@/lib/practice-info';
 
 export default function Navigation() {
@@ -61,6 +62,9 @@ export default function Navigation() {
             >
               {practiceInfo.phoneDisplay}
             </a>
+            <div className="hidden xl:block">
+              <SocialLinks variant="compact" />
+            </div>
             <Button href="/contact" variant="primary" size="sm">
               REQUEST APPOINTMENT
             </Button>
@@ -118,6 +122,12 @@ export default function Navigation() {
             >
               {practiceInfo.phoneDisplay}
             </a>
+            <div className="px-3 pt-2">
+              <p className="mb-3 pl-1 text-[11px] font-bold uppercase tracking-[0.2em] text-aqua-300">
+                Connect with us
+              </p>
+              <SocialLinks variant="compact" />
+            </div>
             <div className="px-3 pt-4">
               <Button href="/contact" variant="primary" size="md" fullWidth>
                 REQUEST APPOINTMENT

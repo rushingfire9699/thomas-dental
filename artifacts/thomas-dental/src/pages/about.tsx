@@ -1,5 +1,6 @@
 import { Link } from 'wouter';
 import PageHero from '@/components/PageHero';
+import SocialLinks from '@/components/SocialLinks';
 import { practiceInfo } from '@/lib/practice-info';
 
 const values = [
@@ -71,6 +72,15 @@ export default function AboutPage() {
               <p>
                 Come in, get comfortable, and make yourself at home. We’d love to welcome you to the Thomas Dental family.
               </p>
+            </div>
+            <div className="mt-10 border border-aqua-200 bg-aqua-50 p-6 sm:p-8">
+              <h3 className="mb-3 font-display text-2xl font-semibold text-navy-950">
+                Let’s stay connected.
+              </h3>
+              <p className="mb-5 max-w-xl text-sm leading-relaxed text-navy-700 sm:text-base">
+                Follow along for healthy smile tips, a look behind the scenes, and what’s new at Thomas Dental.
+              </p>
+              <SocialLinks variant="expanded" />
             </div>
             <Link
               href="/contact"
