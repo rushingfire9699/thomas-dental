@@ -19,8 +19,12 @@ export default function BrandIntroduction() {
           <div className="relative order-2 fade-in-up lg:col-start-2 lg:row-start-1 lg:row-span-2" style={{ animationDelay: '0.2s' }}>
             <div className="relative aspect-[4/5] overflow-hidden shadow-2xl">
               <img
-                src="/dr-george-karr-and-chase-thomas.png"
+                src="/dr-george-karr-and-chase-thomas.webp"
                 alt="Dr. George Karr and Dr. Chase Thomas shaking hands"
+                width={1100}
+                height={1430}
+                loading="lazy"
+                decoding="async"
                 className="absolute inset-0 h-full w-full object-cover object-center"
               />
               <div className="absolute inset-4 border-2 border-aqua-400" aria-hidden="true" />

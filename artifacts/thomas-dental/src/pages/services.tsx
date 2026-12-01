@@ -56,7 +56,7 @@ export default function ServicesPage() {
     <div className="bg-cream">
       <PageHero
         eyebrow={practiceInfo.doctor}
-        title="Care designed around your smile"
+        title="Dental Services in Boca Raton"
         subtitle="Explore common procedure types at Thomas Dental. Every recommendation starts with a calm conversation and a plan made for you."
       />
 

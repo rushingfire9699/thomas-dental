@@ -7,6 +7,7 @@ interface HeroProps {
   primaryCTA: { label: string; href: string };
   secondaryCTA?: { label: string; href: string };
   imageSrc?: string;
+  imageSrcSet?: string;
 }
 
 export default function Hero({
@@ -15,6 +16,7 @@ export default function Hero({
   primaryCTA,
   secondaryCTA,
   imageSrc,
+  imageSrcSet,
 }: HeroProps) {
   return (
     <section className="relative w-full h-[100svh] min-h-[700px] flex items-center justify-center overflow-hidden bg-sky-950 pt-20">
@@ -22,14 +24,18 @@ export default function Hero({
       <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
         <CoastalLinework className="absolute -bottom-14 -right-24 h-[26rem] w-[32rem] text-aqua-100/15 sm:-bottom-16 sm:-right-12 sm:h-[31rem] sm:w-[38rem]" />
         
-        {/* If we have an image, it overlays the pattern but keeps the navy tint */}
+        {/* Keep the hero photo discoverable and high priority for the LCP image. */}
         {imageSrc && (
           <div className="absolute inset-0 z-10">
-            <div
-              className="absolute inset-0 bg-cover bg-center opacity-75"
-              style={{ backgroundImage: `url(${imageSrc})` }}
-              role="img"
-              aria-label="Hero background"
+            <img
+              src={imageSrc}
+              srcSet={imageSrcSet}
+              sizes={imageSrcSet ? '100vw' : undefined}
+              alt=""
+              aria-hidden="true"
+              fetchPriority="high"
+              decoding="async"
+              className="absolute inset-0 h-full w-full object-cover object-center opacity-75"
             />
             <div className="absolute inset-0 bg-gradient-to-b from-sky-950/15 via-sky-950/35 to-sky-950/80" />
             <div className="absolute inset-0 bg-sky-300/10 mix-blend-screen" />

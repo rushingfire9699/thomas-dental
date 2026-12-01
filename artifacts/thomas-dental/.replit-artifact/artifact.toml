@@ -19,10 +19,6 @@ build = [ "pnpm", "--filter", "@workspace/thomas-dental", "run", "build" ]
 serve = "static"
 publicDir = "artifacts/thomas-dental/dist/public"
 
-[[services.production.rewrites]]
-from = "/*"
-to = "/index.html"
-
 [services.env]
 PORT = "19038"
 BASE_PATH = "/"

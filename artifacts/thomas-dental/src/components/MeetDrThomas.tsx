@@ -9,8 +9,12 @@ export default function MeetDrThomas() {
           <div className="lg:col-span-5 relative fade-in-up">
             <div className="aspect-[3/4] bg-navy-50 relative overflow-hidden shadow-xl border border-light-blue-gray">
               <img
-                src="/dr-chase-thomas-bio.png"
+                src="/dr-chase-thomas-bio.webp"
                 alt="Dr. Chase Thomas"
+                width={1122}
+                height={1402}
+                loading="lazy"
+                decoding="async"
                 className="h-full w-full object-cover object-center"
               />
             </div>

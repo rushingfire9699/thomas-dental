@@ -16,6 +16,10 @@ export default function Footer() {
               <img 
                 src="/thomas-dental-logo-transparent.png" 
                 alt="Thomas Dental" 
+                width={2194}
+                height={1500}
+                loading="lazy"
+                decoding="async"
                 className="h-20 w-auto object-contain"
               />
             </Link>

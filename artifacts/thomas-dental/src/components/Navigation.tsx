@@ -41,6 +41,9 @@ export default function Navigation() {
             <img 
               src="/thomas-dental-logo-transparent.png" 
               alt="Thomas Dental" 
+              width={2194}
+              height={1500}
+              decoding="async"
               className="h-14 md:h-16 w-auto object-contain"
             />
           </Link>

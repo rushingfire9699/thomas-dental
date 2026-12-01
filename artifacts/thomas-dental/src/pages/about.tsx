@@ -32,8 +32,12 @@ export default function AboutPage() {
           <div className="relative mx-auto w-full max-w-md">
             <div className="overflow-hidden border-8 border-white bg-aqua-100 shadow-xl">
               <img
-                src="/dr-chase-thomas-bio.png"
+                src="/dr-chase-thomas-bio.webp"
                 alt="Dr. Chase Thomas"
+                width={1122}
+                height={1402}
+                loading="lazy"
+                decoding="async"
                 className="aspect-[4/5] w-full object-cover object-center"
               />
             </div>
