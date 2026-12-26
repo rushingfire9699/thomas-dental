@@ -3,19 +3,19 @@ import SectionHeader from './SectionHeader';
 export default function PatientReviews() {
   const reviews = [
     {
-      name: "Dan U.",
-      date: "Jan 2025",
-      text: "Always a good time. Beautiful work done by the doctor. His staff makes me feel like I’m family!",
+      name: "Delicia Pop",
+      date: "Dec 2026",
+      text: "I can't say enough good things about Dr. Chase Thomas. He is patient, kind, and extremely knowledgeable and talented in this field of work. He takes the time to listen, answer questions, and explain everything in a way that makes you feel comfortable and confident in your care.",
     },
     {
-      name: "Craig H.",
-      date: "Aug 2024",
-      text: "Dr Karr has been my dentist for a number of years. I always receive the best professional services and treatment from Dr Karr and his staff.",
+      name: "Jessica Mendez",
+      date: "Nov 2026",
+      text: "I had a great experience with this dental office. The staff was professional, welcoming, and attentive throughout the entire process. Dr.Chase Thomas took the time to explain everything, address my concerns, and make sure I felt comfortable.",
     },
     {
-      name: "Sandy K.",
-      date: "Sep 2022",
-      text: "Dr. Karr & his Staff are very professional, kind & courteous.",
+      name: "Mary T.",
+      date: "Nov 2026",
+      text: "Dr. Thomas is an amazing dentist! He’s very knowledgeable, caring, and truly takes pride in what he does. He pays attention to the little details and always wants the best for his patients.",
     },
   ];
   const googleReviewsUrl =
@@ -34,7 +34,7 @@ export default function PatientReviews() {
         <div className="mt-8 flex flex-col items-center justify-center gap-3 text-center sm:flex-row sm:gap-5">
           <div
             className="flex items-center gap-2"
-            aria-label="Google rating: 5.0 out of 5 from 40 reviews"
+            aria-label="Google rating: 5.0 out of 5 from 53 reviews"
           >
             <span className="font-display text-lg font-bold text-navy-950">5.0</span>
             <span className="flex text-sunrise-400" aria-hidden="true">
@@ -44,7 +44,7 @@ export default function PatientReviews() {
                 </svg>
               ))}
             </span>
-            <span className="text-sm text-navy-700">40 Google reviews</span>
+            <span className="text-sm text-navy-700">53 Google reviews</span>
           </div>
           <a
             href={googleReviewsUrl}
