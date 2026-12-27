@@ -113,7 +113,7 @@ These are observations about public websites, not proof of Google ranking positi
 
 ## Items that require owner or account access
 
-- **Google Search Console:** Owner-provided screenshots dated Dec 27, 2026 show 234 clicks, 1.9K impressions, 12.3% average CTR, and 11.7 average position for the selected three-month range. The page-indexing report shows seven indexed pages and four not-indexed pages under three reasons: “Page with redirect,” “Crawled - currently not indexed,” and “Duplicate, Google chose different canonical than user.” The homepage inspection says “URL is on Google.” The specific URLs behind the four exclusions and Google-selected canonical for the duplicate were not visible in the screenshots. The agent did not access the account directly.
+- **Google Search Console:** Owner-provided screenshots dated Dec 27, 2026 show 234 clicks, 1.9K impressions, 12.3% average CTR, and 11.7 average position for the selected three-month range. The page-indexing report shows seven indexed pages and four not-indexed pages across “Page with redirect,” “Crawled - currently not indexed,” and “Duplicate, Google chose different canonical than user.” The screenshot identifies the sole URL under “Crawled - currently not indexed” as `http://thomasdentalflorida.com/` (last crawled Oct 17, 2026). A live request now returns a permanent 308 directly to `https://thomasdentalflorida.com/`, which returns 200. The duplicate-canonical report shows zero affected pages. The homepage inspection says “URL is on Google.” This is consistent with Google retaining an older crawl result for the HTTP variant; Google’s live test in Search Console is still needed to confirm what Googlebot sees now.
 - **Google Business Profile:** The agent cannot edit or inspect the owner's dashboard. Verify the regular Friday hours there: the website says “By Appointment Only,” while public search data has at times displayed Friday as closed. Confirm the intended booking availability and synchronize the profile if needed. The site now links directly to the public listing identified by Google Maps place ID.
 - **Business identity:** Confirm legal business name, exact official social profile URLs, and whether the address should be styled as “Avenue, Suite 400” or “Ave #400” in listings.
 - **Performance field data:** The owner-provided Core Web Vitals screenshot says there is not enough usage data in the last 90 days for mobile or desktop. No LCP, INP, or CLS measurements can be reported from that screenshot. Run PageSpeed Insights/Lighthouse for lab diagnostics and review field data when enough real-user data accumulates.
@@ -126,7 +126,7 @@ These are observations about public websites, not proof of Google ranking positi
 
 1. Review and approve the draft page language in `SEO_CONTENT_DRAFTS_FOR_REVIEW.md`.
 2. Confirm Friday booking availability, address formatting, and official profile links in Google Business Profile.
-3. In Search Console, open the three excluded URL examples and verify their exact URLs and Google-selected canonical. A `www` redirect is expected; confirm the duplicate resolves to the apex canonical. Monitor the sitemap rather than repeatedly resubmitting it.
+3. In Search Console, use Test Live URL on `http://thomasdentalflorida.com/` and confirm Google sees the redirect to HTTPS. The duplicate-canonical report currently has zero affected pages; monitor the sitemap rather than repeatedly resubmitting it.
 4. Confirm which service topics should have their own page, based on actual services and patient questions.
 
 ### Days 31–60
