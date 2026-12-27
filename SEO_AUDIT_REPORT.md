@@ -2,7 +2,7 @@
 
 **Audit date:** December 27, 2026  
 **Site reviewed:** `https://thomasdentalflorida.com/`  
-**Production changes:** None. Code changes are kept in the workspace for review and have not been pushed to GitHub.
+**Production changes:** Owner approved pushing the reviewed technical changes to GitHub and deploying them to Vercel after verification.
 
 ## Summary
 
@@ -89,7 +89,7 @@ The main remaining organic-search opportunity is content structure: services are
 | Canonicals | Generated from one preferred apex origin and the registered route path |
 | Structured data | Dentist, Person, WebSite, WebPage and dental-service OfferCatalog; no self-serving aggregate rating/review markup |
 | Business information | Public website and structured data use Thomas Dental, 1590 NW 10th Ave #400, Boca Raton, FL 33486, and (561) 368-9966 |
-| Search Console | Owner-provided screenshot showed “Sitemap processed successfully,” seven discovered pages, zero videos |
+| Search Console | Owner-provided screenshots show the sitemap processed successfully (last read Dec 25, 2026), seven discovered pages, and homepage indexed |
 
 Redirect codes and destinations were checked using live HTTP requests. Google Search Console's historic indexing report is not treated as current deployment evidence.
 
@@ -113,10 +113,10 @@ These are observations about public websites, not proof of Google ranking positi
 
 ## Items that require owner or account access
 
-- **Google Search Console:** The sitemap has been submitted and processed per the supplied screenshot. The agent did not access the account directly, so it cannot verify URL Inspection results, Google-selected canonicals, coverage trends, impressions, clicks, or average position. Continue monitoring the property after recrawls.
+- **Google Search Console:** Owner-provided screenshots dated Dec 27, 2026 show 234 clicks, 1.9K impressions, 12.3% average CTR, and 11.7 average position for the selected three-month range. The page-indexing report shows seven indexed pages and four not-indexed pages under three reasons: “Page with redirect,” “Crawled - currently not indexed,” and “Duplicate, Google chose different canonical than user.” The homepage inspection says “URL is on Google.” The specific URLs behind the four exclusions and Google-selected canonical for the duplicate were not visible in the screenshots. The agent did not access the account directly.
 - **Google Business Profile:** The agent cannot edit or inspect the owner's dashboard. Verify the regular Friday hours there: the website says “By Appointment Only,” while public search data has at times displayed Friday as closed. Confirm the intended booking availability and synchronize the profile if needed. The site now links directly to the public listing identified by Google Maps place ID.
 - **Business identity:** Confirm legal business name, exact official social profile URLs, and whether the address should be styled as “Avenue, Suite 400” or “Ave #400” in listings.
-- **Performance field data:** No Search Console Core Web Vitals report or CrUX/PageSpeed field data was available in this audit. The audit does not claim measured LCP, INP, or CLS. Lighthouse/CrUX should be run after publishing and real-user data should be reviewed when available.
+- **Performance field data:** The owner-provided Core Web Vitals screenshot says there is not enough usage data in the last 90 days for mobile or desktop. No LCP, INP, or CLS measurements can be reported from that screenshot. Run PageSpeed Insights/Lighthouse for lab diagnostics and review field data when enough real-user data accumulates.
 - **Structured-data validation:** The generated JSON-LD parses as valid JSON and its canonical IDs are consistent. A Google Rich Results Test and Schema.org validator were not run, so this is not a claim of validator approval.
 - **Google Maps security settings:** No Cloudflare security dashboard setting was changed or independently audited in this pass. Production pages and assets were publicly fetchable by the test requests.
 
@@ -126,7 +126,7 @@ These are observations about public websites, not proof of Google ranking positi
 
 1. Review and approve the draft page language in `SEO_CONTENT_DRAFTS_FOR_REVIEW.md`.
 2. Confirm Friday booking availability, address formatting, and official profile links in Google Business Profile.
-3. In Search Console, inspect the homepage and key public pages; monitor the sitemap and indexing reports rather than repeatedly resubmitting a successful sitemap.
+3. In Search Console, open the three excluded URL examples and verify their exact URLs and Google-selected canonical. A `www` redirect is expected; confirm the duplicate resolves to the apex canonical. Monitor the sitemap rather than repeatedly resubmitting it.
 4. Confirm which service topics should have their own page, based on actual services and patient questions.
 
 ### Days 31–60
@@ -158,4 +158,4 @@ These are observations about public websites, not proof of Google ranking positi
 
 ## Deployment boundary
 
-No changes from this audit have been pushed to GitHub or published. Since pushing to this repository can trigger Vercel production deployment, the code remains local until the owner reviews it and explicitly approves the deployment.
+The owner explicitly approved pushing the verified changes and deploying them to production. Verify the Vercel deployment and live pages after the push; no clinical service-page drafts are included in the release.
