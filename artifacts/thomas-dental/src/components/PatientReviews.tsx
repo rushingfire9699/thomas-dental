@@ -1,4 +1,5 @@
 import SectionHeader from './SectionHeader';
+import { practiceInfo } from '@/lib/practice-info';
 
 export default function PatientReviews() {
   const reviews = [
@@ -18,8 +19,7 @@ export default function PatientReviews() {
       text: "Dr. Thomas is an amazing dentist! He’s very knowledgeable, caring, and truly takes pride in what he does. He pays attention to the little details and always wants the best for his patients.",
     },
   ];
-  const googleReviewsUrl =
-    "https://www.google.com/maps/search/?api=1&query=Dr%20George%20Karr%20-%20Dr%20Chase%20Thomas%2C%20Boca%20Raton%20FL";
+  const googleReviewsUrl = practiceInfo.googleBusinessProfileUrl;
 
   return (
     <section className="py-24 sm:py-32 bg-off-white relative overflow-hidden">

@@ -54,7 +54,6 @@ export function getStructuredData(path: string) {
         '@type': 'Dentist',
         '@id': businessId,
         name: 'Thomas Dental',
-        legalName: 'Thomas Dental, PLLC',
         url: preferredSiteOrigin,
         telephone: practiceInfo.phoneHref.replace(/^tel:/, ''),
         description:
@@ -72,7 +71,10 @@ export function getStructuredData(path: string) {
           url: `${preferredSiteOrigin}/thomas-dental-logo-transparent.png`,
         },
         image: openGraphImage,
-        sameAs: socialProfiles.map((profile) => profile.href),
+        sameAs: [
+          practiceInfo.googleBusinessProfileUrl,
+          ...socialProfiles.map((profile) => profile.href),
+        ],
         employee: { '@id': `${preferredSiteOrigin}/about#dr-chase-thomas` },
         openingHoursSpecification: [
           {

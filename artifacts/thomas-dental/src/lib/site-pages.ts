@@ -18,9 +18,9 @@ export type SitePage = {
 export const sitePages: SitePage[] = [
   {
     path: '/',
-    title: 'Thomas Dental | Dentist in Boca Raton, FL | Dr. Chase Thomas',
+    title: 'Dentist in Boca Raton, FL | Thomas Dental',
     description:
-      'Thomas Dental is a private family and general dental practice in Boca Raton, Florida, led by Dr. Chase Thomas, DMD. Discover personalized, comprehensive dental care in a comfortable and welcoming environment.',
+      'Thomas Dental provides personalized general, cosmetic and implant dentistry in Boca Raton, FL. Discover modern dental care with Dr. Chase Thomas, DMD.',
     component: HomePage,
     priority: 1,
   },

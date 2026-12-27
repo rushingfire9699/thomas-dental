@@ -1,0 +1,1 @@
+- [Thomas Dental SEO content guardrails](seo-content-guardrails.md) — clinical and business claims need verification; keep new service copy unpublished until Dr. Thomas approves it.

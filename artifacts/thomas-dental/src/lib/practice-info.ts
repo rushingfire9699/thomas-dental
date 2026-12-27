@@ -6,6 +6,8 @@ export const practiceInfo = {
   email: 'info@thomasdentalflorida.com',
   website: 'thomasdentalflorida.com',
   websiteHref: 'https://thomasdentalflorida.com',
+  googleBusinessProfileUrl:
+    'https://www.google.com/maps/place/?q=place_id:ChIJI_Z8gwYe2YgRuu0D4EC6dgE',
   addressLine1: '1590 NW 10th Ave #400',
   addressLine2: 'Boca Raton, FL 33486',
   fullAddress: '1590 NW 10th Ave #400, Boca Raton, FL 33486',
